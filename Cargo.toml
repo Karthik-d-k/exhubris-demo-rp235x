@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["blinky"]
+
+[workspace.dependencies]
+userlib = { git = "https://github.com/Karthik-d-k/exhubris-riscv-hazard3", rev="54b87438a6c1658a13355add40248c21c9c19990" } # branch: rp235x-cortex-m33
+rp235x-gpio = { git = "https://github.com/Karthik-d-k/exhubris-riscv-hazard3", rev="407f8612f9456c3043e41568babe890171ceeeb5" } # branch: riscv
+
+[profile.release]
+debug = true
+lto = true

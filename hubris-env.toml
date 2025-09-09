@@ -1,0 +1,6 @@
+# Tells hubake what version of the tools we expect.
+
+[system]
+source = "git"
+repo = "https://github.com/Karthik-d-k/exhubris-riscv-hazard3"
+rev = "54b87438a6c1658a13355add40248c21c9c19990" # branch: rp235x-cortex-m33
